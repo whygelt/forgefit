@@ -280,7 +280,56 @@ html{color-scheme:dark}body{line-height:1.45}main{max-width:740px;padding:18px 1
 .recipePick{display:block;width:100%;text-align:left;margin:5px 0;padding:10px;font-size:12px}.recipePick small{display:block;font-size:10px;color:var(--muted);font-weight:400;margin-top:4px}
 #wingsPanel{padding:0!important;margin:15px 0!important}#wingsPanel>summary{padding:16px;font-size:14px;font-weight:650;cursor:pointer}#wingsPanel>summary span{display:block;margin:4px 0 0 18px;font-size:11px;color:var(--muted);font-weight:400}.wingsContent{padding:0 15px 15px}
 .foodResultMeta{font-size:11px}.foodResultMeta>span:first-child{min-width:0}.metricNote{line-height:1.5}#foodSearch::-webkit-search-cancel-button{cursor:pointer}
-</style><style>.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}</style></head>
+</style><style>.srOnly{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}</style><style id="ff-nutrition-7">
+/* ForgeFit 7 — adaptive nutrition dashboard. */
+#food .ffEyebrow{display:block;font-size:10px;letter-spacing:.15em;font-weight:850;color:var(--accent)}
+#food #macroBars{display:none!important}
+#food .ffNutGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:19px 0 0}
+#food .ffNutCell{min-width:0;border:1px solid #304034;border-radius:14px;padding:11px 12px;background:rgba(10,18,12,.55)}
+#food .ffNutCell span{color:#b6c5b5;font-size:10px;display:block;line-height:1.35}#food .ffNutCell strong{font-size:18px;line-height:1.15;display:block;margin:5px 0 10px;font-weight:780;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+#food .ffNutTrack{background:#2b362d;border-radius:10px;height:4px;overflow:hidden}#food .ffNutTrack i{display:block;height:100%;max-width:100%;border-radius:10px;background:var(--accent)}
+#food .ffNutCell[data-kind="sugar"] .ffNutTrack i{background:#f2b96d}#food .ffNutCell[data-kind="fat"] .ffNutTrack i{background:#a6bfda}#food .ffNutCell[data-kind="unsat"] .ffNutTrack i{background:#7dd9c0}
+#food .ffTrackingStreak{border-top:1px solid #344732;padding:12px 2px 2px;display:flex;justify-content:space-between;gap:7px;align-items:center;margin-top:12px}#food .ffTrackingStreak span{font-size:10px;letter-spacing:.08em;color:var(--accent);font-weight:800}#food .ffTrackingStreak strong{font-size:10px;color:#a8bba8;font-weight:500;text-align:right}
+#food .ffHydrationStrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:10px}#food .ffHydrationStrip button{min-width:0;background:#18261a;border:1px solid #304c30;border-radius:12px;min-height:60px;padding:8px 5px;color:#cad6c7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}#food .ffHydrationStrip span{font-size:10px;color:#a5b7a7}#food .ffHydrationStrip strong{font-size:14px;line-height:1.2;color:var(--accent);font-variant-numeric:tabular-nums}
+#food .ffSectionTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;position:relative;margin:14px 0 16px;padding:4px;border:1px solid #33412f;border-radius:14px;background:#111a13}
+#food .ffSectionTabs button{min-width:0;min-height:43px;padding:6px 2px;background:transparent;border:0;color:#a4b0a6;font-size:11px;border-radius:10px}
+#food .ffSectionTabs button.selected{background:var(--accent);color:#18200b;font-weight:850}
+#food .ffFoodPanel{min-height:115px;padding:0 2px 12px;animation:ffPanelIn .22s ease-out}#food .ffFoodPanel[hidden]{display:none!important}
+@keyframes ffPanelIn{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+#food .ffPanelTop{display:flex;align-items:center;justify-content:space-between;margin:5px 0 14px}#food .ffPanelTop h2{font-size:23px;letter-spacing:-.04em;margin:4px 0}#food .ffPanelSymbol{font-size:28px;color:#b4e56a}
+#food .ffDrinkHeadline{display:flex;gap:9px;align-items:baseline}#food .ffDrinkHeadline b{font-size:31px;letter-spacing:-.06em}#food .ffDrinkHeadline span{font-size:12px;color:var(--muted)}
+#food .ffFluidTrack{height:9px;border-radius:12px;background:#222d24;overflow:hidden;margin:10px 0 14px}#food .ffFluidTrack i{height:100%;display:block;background:linear-gradient(90deg,#68bbad,#d8ff8b);width:0;transition:width .35s}
+#food .ffStatStrip{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 19px}#food .ffStatStrip>div{background:#121d16;border:1px solid #2d3a30;border-radius:13px;padding:11px}#food .ffStatStrip span{display:block;font-size:10px;color:#9daea2}#food .ffStatStrip strong{display:block;font-size:18px;font-variant-numeric:tabular-nums;margin-top:4px}
+#food .ffQuickLabel{font-size:10px;font-weight:850;letter-spacing:.1em;color:#bacdb5;margin:0 0 8px}#food .ffDrinkQuick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:16px}#food .ffDrinkQuick button{min-width:0;min-height:65px;padding:8px 4px;border:1px solid #526c3c;background:#20311c;color:#d4f4aa;border-radius:13px;font-size:11px}
+#food .ffAccord{border-top:1px solid #2d3b30;border-bottom:1px solid #2d3b30;padding:5px 0 14px}#food .ffAccord summary{font-size:13px;font-weight:800;padding:15px 4px;cursor:pointer;color:var(--accent)}
+#food .ffFormGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#food .ffFormGrid label{min-width:0;display:block;font-size:11px;color:#afbfad}#food .ffFormGrid .ffFull{grid-column:1/-1}#food .ffFormGrid input,#food .ffFormGrid select{width:100%;min-width:0;display:block;margin-top:5px;font-size:16px!important;padding:10px 11px;background:#18241b;border:1px solid #334535;color:#f4f8f4}
+#food .ffFullBtn{width:100%;margin:14px 0 5px;min-height:49px}#food .ffHint{font-size:11px;color:#94a497;line-height:1.6;margin:12px 0 15px}
+#food .ffLog{margin:18px 0}#food .ffLogItem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #29362b}#food .ffLogItem b{display:block;font-size:14px}#food .ffLogItem small{display:block;font-size:11px;color:#96a397;line-height:1.5;margin-top:3px}#food .ffLogItemActions{display:flex;align-items:center;gap:6px;flex-shrink:0}#food .ffLogItemActions button{border:1px solid #374436;border-radius:11px;background:#171e18;min-height:37px;padding:7px 11px;font-size:11px}#food .ffLogItemActions button.ffConsume{background:var(--accent);color:#192209;border:0}#food .ffLogItemActions button.ffDelete{color:#f4a6a7}
+#food .ffGoalLine{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;font-size:12px;color:#b9c9ba}#food .ffGoalLine input{max-width:112px;min-width:0;text-align:right}
+#food .ffSuppHighlights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:18px}#food .ffSuppHighlights>div{border:1px solid #2e4532;border-radius:13px;padding:11px 6px;text-align:center;background:#121b13}#food .ffSuppHighlights span{font-size:10px;color:#9fac9c;display:block}#food .ffSuppHighlights strong{font-size:16px;font-variant-numeric:tabular-nums;display:block;margin-top:4px}
+#food .ffSuppForm{background:#121b13;border:1px solid #30442e;border-radius:16px;padding:14px}
+#food .ffPlanControls{display:grid;grid-template-columns:1fr auto;gap:7px;align-items:end;margin:17px 0}#food .ffPlanControls label{grid-column:1/-1;color:#a4b8a8;font-size:11px}#food .ffPlanControls input{min-width:0;width:100%;background:#152019;border:1px solid #3c5038}#food .ffPlanControls button{font-size:12px;padding:11px}
+#food .ffPlanSummary{padding:16px;border-radius:15px;background:linear-gradient(100deg,#1b2b18,#111a13);border:1px solid #334932;line-height:1.6;font-size:12px}#food .ffPlanSummary strong{font-size:20px;letter-spacing:-.04em}#food .ffPlanSummary small{display:block;color:#a5b7a5}
+#food .ffWeekCard{padding:21px 0 25px;border-top:1px solid #314032;margin:22px 0}#food .ffWeekHead{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}#food .ffWeekHead h2{font-size:23px;line-height:1.15;margin:6px 0 3px;letter-spacing:-.045em}#food .ffWeekHead p{font-size:11px;color:#9eada0;margin:0}#food .ffWeekArrows{display:flex;gap:6px}#food .ffWeekArrows button{font-size:23px;width:39px;height:39px;min-height:39px;padding:0;border:1px solid #3e4a3d;background:transparent}#food .ffWeekKPIs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:17px 0}#food .ffWeekKpi{background:#132015;border:1px solid #334534;border-radius:14px;padding:12px}#food .ffWeekKpi span{display:block;font-size:10px;color:#a8b7a9}#food .ffWeekKpi b{display:block;font-size:21px;letter-spacing:-.04em;margin-top:4px}#food .ffWeekChart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:end;gap:5px;height:150px;margin:14px 0 0}#food .ffWeekCol{min-width:0;display:flex;flex-direction:column;align-items:center;height:100%;justify-content:flex-end;gap:5px}#food .ffWeekCol .ffWeekBarWrap{width:100%;max-width:31px;height:108px;display:flex;align-items:flex-end;background:#19291b;border-radius:7px;overflow:hidden}#food .ffWeekCol .ffWeekBar{width:100%;min-height:0;background:#526f46;border-radius:6px;transition:height .35s}#food .ffWeekCol.today .ffWeekBar{background:var(--accent)}#food .ffWeekCol .ffWeekNum{font-size:9px;white-space:nowrap;color:#b9c8b9;font-variant-numeric:tabular-nums}#food .ffWeekCol .ffWeekDay{font-size:10px;color:#889a8b}#food .ffWeekCol.today .ffWeekDay{color:var(--accent)}
+#food .ffRewardFlash{animation:ffRewardFlash .6s ease-out}@keyframes ffRewardFlash{0%{box-shadow:0 0 0 0 #c7f36b88}100%{box-shadow:0 0 0 14px #c7f36b00}}
+#food .ffMealCount{display:inline-block;font-size:10px;color:#c7f36b;margin-left:7px}
+#food .mealToggle{min-height:75px}
+/* Safari keyboard: keep results in visual viewport, never cover tappable items. */
+body.ffKeyboardOpen .tabs,body.ffKeyboardOpen #ffGymPlayer{display:none!important}
+#gym input[type="number"],#gym .guidedSet input,#gym .sets input,#gym .gymEditRow input,#gym input[type="text"]{font-size:16px!important;-webkit-text-size-adjust:100%}
+#foodModal.open .sheet{display:flex;flex-direction:column;max-height:min(94dvh,var(--ffViewportHeight,94dvh));overflow:hidden;padding-bottom:18px}
+#foodModal .foodSearchSticky,#foodModal .libActions,#foodModal .sheet>.row{flex-shrink:0}
+#foodModal #foodLibrary{overflow-y:auto!important;overscroll-behavior:contain;min-height:70px;flex:1;display:block;scrollbar-width:thin}
+#foodModal .foodResult{margin-bottom:8px}
+#foodModal .catalogFootnote,#foodModal #moreFoods{flex-shrink:0}
+body.ffKeyboardOpen #foodModal.open{padding:0!important;align-items:flex-start!important;height:var(--ffViewportHeight,100dvh)!important;inset:var(--ffViewportTop,0px) 0 auto 0!important}
+body.ffKeyboardOpen #foodModal.open .sheet{height:var(--ffViewportHeight,100dvh)!important;max-height:var(--ffViewportHeight,100dvh)!important;min-height:0!important;border-radius:0!important;margin:0!important;padding:10px 14px 6px!important}
+body.ffKeyboardOpen #foodModal .libActions,body.ffKeyboardOpen #foodModal .brandFilters,body.ffKeyboardOpen #foodModal .catalogFootnote{display:none!important}
+body.ffKeyboardOpen #foodModal .foodSearchSticky{top:0;padding-top:0}
+body.ffKeyboardOpen .toast{bottom:18px}
+@media(max-width:420px){#food .ffNutCell{padding:11px 10px}#food .ffHydrationStrip strong{font-size:12px}#food .ffDrinkQuick button{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#food .ffFoodPanel,#food .ffRewardFlash{animation:none!important}}
+</style></head>
 <body><main><header class="appHeader"><div class="appWordmark">FORGEFIT<span>ERNÄHRUNG · TRAINING · ROUTINE</span></div><button id="appSettings" aria-label="Daten und Sicherung"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v12m-4-4 4 4 4-4M5 15v5h14v-5"/></svg></button></header><div id="storageWarning" class="storageWarning" role="alert" hidden>Deine Änderungen konnten nicht dauerhaft gespeichert werden. Sichere deine Daten über das Symbol oben.</div><div class="globalDateNav" id="globalDateNav">
 <button id="globalPrev" aria-label="Vorheriger Tag">‹</button>
 <div id="globalDateDays" class="globalDateDays"></div>
@@ -289,8 +338,37 @@ html{color-scheme:dark}body{line-height:1.45}main{max-width:740px;padding:18px 1
 </div>
 <div class="topbar" style="display:none"><div id="date" class="small muted"></div></div>
 
-<section id="food" class="page active"><div class="card"><div class="row between"><div><div class="small muted" id="foodDayHeading">DEIN TAG</div><div class="big" id="calories">0</div><div class="small muted" id="calGoal">/ 2200 kcal</div></div><button class="primary" id="openFood">+ Essen</button></div><div id="macroBars"></div><button class="ghost" id="toggleMicros" style="width:100%;margin-top:8px">Mikronährstoffe ↓</button><div id="micros" style="display:none"></div></div>
-<div class="foodLogHeading"><div class="sectionLabel">Deine Mahlzeiten</div><button id="undoMeal" hidden>Rückgängig</button></div><div class="list" id="eaten"></div>
+<section id="food" class="page active"><div class="card"><div class="row between"><div><div class="small muted" id="foodDayHeading">DEIN TAG</div><div class="big" id="calories">0</div><div class="small muted" id="calGoal">/ 2200 kcal</div></div><button class="primary" id="openFood">+ Essen</button></div><div id="macroBars"></div><div id="ffNutrientGrid" class="ffNutGrid" aria-label="Nährstoffe auf einen Blick"></div><div id="ffHydrationStrip" class="ffHydrationStrip"></div><div id="ffTrackingStreak" class="ffTrackingStreak"></div><button class="ghost" id="toggleMicros" style="width:100%;margin-top:8px">Mikronährstoffe ↓</button><div id="micros" style="display:none"></div></div>
+<div class="ffSectionTabs" role="group" aria-label="Ernährungsbereiche">
+  <button type="button" data-ffpanel="meals" class="selected">Essen</button>
+  <button type="button" data-ffpanel="drinks">Trinken</button>
+  <button type="button" data-ffpanel="supplements">Supplements</button>
+  <button type="button" data-ffpanel="plan">Planen</button>
+</div>
+<section id="ffPanelMeals" class="ffFoodPanel"><div class="foodLogHeading"><div class="sectionLabel">Deine Mahlzeiten</div><button id="undoMeal" hidden>Rückgängig</button></div><div class="list" id="eaten"></div></section>
+<section id="ffPanelDrinks" class="ffFoodPanel" hidden>
+ <div class="ffPanelTop"><div><span class="ffEyebrow">HYDRATION</span><h2>Getränke & Koffein</h2></div><span class="ffPanelSymbol" aria-hidden="true">◉</span></div>
+ <div class="ffDrinkHeadline"><b id="ffFluidTotal">0 ml</b><span id="ffFluidGoalText">von 2.000 ml</span></div><div class="ffFluidTrack"><i id="ffFluidBar"></i></div>
+ <div class="ffStatStrip"><div><span>Koffein</span><strong id="ffCaffeineTotal">0 mg</strong></div><div><span>Zucker aus Getränken</span><strong id="ffDrinkSugar">0 g</strong></div></div>
+ <div class="ffQuickLabel">SCHNELL ERFASSEN</div><div class="ffDrinkQuick"><button type="button" data-ffquick="water">+ 250 ml Wasser</button><button type="button" data-ffquick="tea">+ 250 ml Tee</button><button type="button" data-ffquick="coffee">+ 200 ml Kaffee</button></div>
+ <details class="ffAccord" id="ffDrinkDetails"><summary>＋ Anderes Getränk eintragen</summary>
+ <div class="ffFormGrid"><label>Getränkeart<select id="ffDrinkType"><option value="water">Wasser</option><option value="tea">Kräutertee ungesüßt</option><option value="blacktea">Schwarzer Tee ungesüßt</option><option value="coffee">Kaffee schwarz</option><option value="custom">Eigenes Getränk</option></select></label><label>Menge (ml)<input id="ffDrinkAmount" type="number" inputmode="decimal" value="250" min="1" max="10000"></label><label class="ffFull">Bezeichnung<input id="ffDrinkName" type="text" maxlength="80" placeholder="z. B. Haferdrink"></label><label>Kcal / 100 ml<input id="ffDrinkKcal" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label>Zucker / 100 ml (g)<input id="ffDrinkSugarInput" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label>Protein / 100 ml (g)<input id="ffDrinkProtein" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label>KH / 100 ml (g)<input id="ffDrinkCarbs" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label>Fett / 100 ml (g)<input id="ffDrinkFat" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label>Koffein gesamt (mg)<input id="ffDrinkCaffeine" type="number" inputmode="decimal" min="0" step="any" value="0"></label></div><p class="ffHint">Tee und Kaffee: Koffeinwerte sind grobe Richtwerte. Bei eigenen Getränken die Packungsangaben verwenden.</p><button type="button" class="primary ffFullBtn" id="ffDrinkAdd">Getränk speichern +</button>
+ </details><div id="ffDrinkLog" class="ffLog"></div><div class="ffGoalLine"><label for="ffWaterGoal">Tagesziel Flüssigkeit (ml)</label><input id="ffWaterGoal" type="number" inputmode="numeric" min="250" max="10000" step="250" value="2000"></div><p class="ffHint">Alle hier erfassten Getränke zählen zur Flüssigkeitsmenge. Kalorien und Makros fließen in die Tagesbilanz ein.</p>
+</section>
+<section id="ffPanelSupplements" class="ffFoodPanel" hidden>
+ <div class="ffPanelTop"><div><span class="ffEyebrow">MICRONUTRIENTS</span><h2>Supplement-Journal</h2></div><span class="ffPanelSymbol" aria-hidden="true">✦</span></div>
+ <p class="ffHint">Halte fest, was du wirklich eingenommen hast. Wirkstoffmenge anhand der Packung eingeben – keine Dosierungsempfehlung.</p>
+ <div class="ffSuppHighlights" id="ffSuppHighlights"></div>
+ <div class="ffSuppForm"><div class="ffFormGrid"><label class="ffFull">Wirkstoff<select id="ffSuppType"><option value="vitD">Vitamin D3</option><option value="omega3">Omega-3 (EPA + DHA)</option><option value="magnesium">Magnesium (elementar)</option><option value="creatine">Kreatin</option><option value="zinc">Zink</option><option value="vc">Vitamin C</option><option value="b12">Vitamin B12</option><option value="iodine">Jod</option><option value="selenium">Selen</option><option value="custom">Anderer Wirkstoff</option></select></label><label class="ffFull" id="ffSuppNameWrap" hidden>Wirkstoffname<input type="text" id="ffSuppName" maxlength="75" placeholder="Name vom Etikett"></label><label>Menge je Einnahme<input type="number" id="ffSuppDose" min="0.001" step="any" inputmode="decimal" placeholder="Laut Etikett"></label><label>Einheit<select id="ffSuppUnit"><option value="mg">mg</option><option value="µg">µg</option><option value="g">g</option><option value="IE">IE (nur D3)</option></select></label></div><button class="primary ffFullBtn" type="button" id="ffSuppAdd">Einnahme protokollieren +</button></div>
+ <div id="ffSuppLog" class="ffLog"></div><p class="ffHint">Supplement-Nährstoffe werden zu bekannten Vitamin- und Mineralstoffwerten addiert. Omega-3 und Kreatin erscheinen separat. Fehlende Produktangaben bleiben unbekannt.</p>
+</section>
+<section id="ffPanelPlan" class="ffFoodPanel" hidden>
+ <div class="ffPanelTop"><div><span class="ffEyebrow">MEAL PREP</span><h2>Essen vorplanen</h2></div><span class="ffPanelSymbol" aria-hidden="true">◷</span></div>
+ <p class="ffHint">Plane Mahlzeiten für heute oder einen zukünftigen Tag. Geplante Kalorien zählen erst nach „Gegessen“ zur Tagesbilanz.</p>
+ <div class="ffPlanControls"><label for="ffPlanDate">Tag auswählen</label><input type="date" id="ffPlanDate"><button id="ffPlanAdd" type="button" class="primary">+ Essen planen</button></div>
+ <div id="ffPlanSummary" class="ffPlanSummary"></div><div id="ffPlanList" class="ffLog"></div>
+</section>
+<section class="ffWeekCard" aria-labelledby="ffWeekTitle"><div class="ffWeekHead"><div><span class="ffEyebrow">7-TAGE-ÜBERBLICK</span><h2 id="ffWeekTitle">Dein Wochenschnitt</h2><p id="ffWeekSubtitle"></p></div><div class="ffWeekArrows"><button id="ffWeekBack" aria-label="Vorherige Woche">‹</button><button id="ffWeekForward" aria-label="Nächste Woche">›</button></div></div><div class="ffWeekKPIs" id="ffWeekKPIs"></div><div class="ffWeekChart" id="ffWeekChart"></div><p class="ffHint">Ø pro Tag mit Ernährungseintrag. Leere Tage werden nicht als 0 kcal gewertet. Geplante Mahlzeiten zählen nicht mit.</p></section>
 
 <div class="card"><h2>Coach</h2><div class="muted small" style="margin-bottom:8px">Hinweise aus mehreren Tagen · Zufuhr ≠ Blutwert.</div><div id="coach"></div></div>
 </section>
@@ -370,9 +448,9 @@ var $=function(s){return document.querySelector(s)}, $$=function(s){return Array
 var now=new Date(), day=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
 $("#date").textContent=new Intl.DateTimeFormat("de-DE",{weekday:"short",day:"2-digit",month:"short"}).format(now);
 var viewDay=day;
-var DEFAULT={profile:{name:"FORGER",weight:90,height:186,age:22,sex:"male",calories:2200,goal:"Cut",theme:"Obsidian"},shift:"mid",foodLog:{},customFoods:[],schedules:{},workout:0,logs:[],cardio:{},steps:{},grat:{},health:{},memories:[],feelings:{},todos:[],todoHistory:[],gymDayByDate:{}};
+var DEFAULT={profile:{name:"FORGER",weight:90,height:186,age:22,sex:"male",calories:2200,goal:"Cut",theme:"Obsidian"},shift:"mid",foodLog:{},customFoods:[],schedules:{},workout:0,logs:[],cardio:{},steps:{},grat:{},health:{},memories:[],feelings:{},todos:[],todoHistory:[],gymDayByDate:{},plannedFoodLog:{},drinkLog:{},supplementLog:{}};
 var state;try{state=Object.assign(JSON.parse(JSON.stringify(DEFAULT)),JSON.parse(localStorage.getItem("forgefit_v4")||"{}"))}catch(e){state=JSON.parse(JSON.stringify(DEFAULT))}
-["foodLog","customFoods","schedules","logs","cardio","steps","grat","health","memories","feelings","todos","todoHistory","gymDayByDate"].forEach(function(k){if(state[k]==null)state[k]=JSON.parse(JSON.stringify(DEFAULT[k]))});
+["foodLog","customFoods","schedules","logs","cardio","steps","grat","health","memories","feelings","todos","todoHistory","gymDayByDate","plannedFoodLog","drinkLog","supplementLog"].forEach(function(k){if(state[k]==null)state[k]=JSON.parse(JSON.stringify(DEFAULT[k]))});
 
 function toast(x){var t=$("#toast");t.textContent=x;t.classList.add("show");setTimeout(function(){t.classList.remove("show")},1300)}
 var foods=[
@@ -1082,13 +1160,15 @@ function known(f,k){return f&&f[k]!==null&&f[k]!==undefined&&f[k]!==''&&Number.i
 function fmt(n,d){if(n==null||!Number.isFinite(Number(n)))return '—';return Number(n).toLocaleString('de-DE',{maximumFractionDigits:d==null?1:d})}
 function resolveFood(e){return e.nutrients||(e.foodId&&foodIndex.get(e.foodId))||db().find(function(f){return f.name===e.name})||{name:e.name}}
 function db(){if(!dbCache||dbCacheCustom!==state.customFoods||dbCacheLength!==state.customFoods.length){dbCache=foods.concat(state.customFoods);dbCacheCustom=state.customFoods;dbCacheLength=state.customFoods.length}return dbCache}
-function totalsFor(d){var t={},missing={},keys=nutritionKeys;keys.forEach(function(k){t[k]=0;missing[k]=0});(state.foodLog[d]||[]).forEach(function(e){var f=resolveFood(e),q=Number(e.g);if(!Number.isFinite(q)||q<=0)return;keys.forEach(function(k){if(known(f,k))t[k]+=Number(f[k])*q/100;else missing[k]++})});Object.defineProperty(t,'missing',{value:missing});return t}
+function totalsFor(d){var t={},missing={},keys=nutritionKeys;keys.forEach(function(k){t[k]=0;missing[k]=0});(state.foodLog[d]||[]).forEach(function(e){var f=resolveFood(e),q=Number(e.g);if(!Number.isFinite(q)||q<=0)return;keys.forEach(function(k){if(known(f,k))t[k]+=Number(f[k])*q/100;else missing[k]++})});(state.drinkLog[d]||[]).forEach(function(e){var n=e.nutrients||{},q=Number(e.ml);if(!Number.isFinite(q)||q<=0)return;keys.forEach(function(k){if(known(n,k))t[k]+=Number(n[k])*q/100})});
+(state.supplementLog[d]||[]).forEach(function(e){if(e.key&&keys.indexOf(e.key)>=0&&Number.isFinite(Number(e.amount))&&Number(e.amount)>0){var n=ffSupplementInBase(e);t[e.key]+=n}});
+Object.defineProperty(t,'missing',{value:missing});return t}
 function labelRows(f,g){return nutrientLabels.map(function(x){var v=known(f,x[1])?fmt(Number(f[x[1]])*g/100,x[1]==='salt'?2:1)+' '+x[2]:'unbekannt';var qual=(f.qualifiers||{})[x[1]];if(known(f,x[1])&&qual)v=qualText(qual)+v;return [x[0],v]})}
 function qualText(q){return /LESS|^<$/.test(q)?'< ': /GREATER|^>$/.test(q)?'> ':q?'≈ ':''}
 function sourceText(f){return f.reweId?'REWE · Produktangaben':f.barcode&&/Open Food Facts/.test(f.source||'')?'Open Food Facts · Community':f.estimate?'Richtwert · geschätzt':f.source||'Eigene Angaben'}
 function safeSource(f){try{var u=new URL(f.sourceUrl);return u.protocol==='https:'&&(/(^|\.)rewe\.de$/.test(u.hostname)||/(^|\.)openfoodfacts\.org$/.test(u.hostname))?u.href:''}catch(e){return ''}}
 function nutrientTable(f,q){return '<table class="label-table">'+labelRows(f,q).map(function(x){return '<tr><td>'+escapeHTML(x[0])+'</td><td>'+escapeHTML(x[1])+'</td></tr>'}).join('')+'</table>'}
-function metric(n,v,g,u,key){var t=totalsFor(viewDay),partial=t.missing[key]>0,empty=entries(viewDay).length>0&&entries(viewDay).every(function(e){return !known(resolveFood(e),key)});g=Number(g)||1;v=Number(v)||0;return '<button type="button" class="metric clickMetric" data-nutrient="'+key+'"><span class="metricHead"><b>'+n+'</b><span>'+(empty?'unbekannt':(partial?'≈ ':'')+fmt(v)+' / '+fmt(g,0)+' '+u)+'</span></span><span class="bar"><i style="width:'+(empty?0:Math.min(100,Math.max(0,v/g*100)))+'%"></i></span>'+(partial?'<span class="metricNote">'+t.missing[key]+' Einträge ohne Angabe</span>':'')+'</button>'}
+function metric(n,v,g,u,key){var t=totalsFor(viewDay),partial=t.missing[key]>0,empty=entries(viewDay).length>0&&entries(viewDay).every(function(e){return !known(resolveFood(e),key)})&&!(state.supplementLog[viewDay]||[]).some(function(e){return e.key===key})&&!(state.drinkLog[viewDay]||[]).some(function(e){return known(e.nutrients,key)});g=Number(g)||1;v=Number(v)||0;return '<button type="button" class="metric clickMetric" data-nutrient="'+key+'"><span class="metricHead"><b>'+n+'</b><span>'+(empty?'unbekannt':(partial?'≈ ':'')+fmt(v)+' / '+fmt(g,0)+' '+u)+'</span></span><span class="bar"><i style="width:'+(empty?0:Math.min(100,Math.max(0,v/g*100)))+'%"></i></span>'+(partial?'<span class="metricNote">'+t.missing[key]+' Einträge ohne Angabe</span>':'')+'</button>'}
 function renderFood(){var t=totalsFor(viewDay),r=refs();$('#calories').textContent=entries(viewDay).length&&entries(viewDay).every(function(e){return !known(resolveFood(e),'kcal')})?'—':(t.missing.kcal?'≈ ':'')+fmt(t.kcal,0);$('#calGoal').textContent='/ '+fmt(state.profile.calories,0)+' kcal';$('#foodDayHeading').textContent=viewDay===day?'DEIN TAG':new Intl.DateTimeFormat('de-DE',{day:'numeric',month:'long'}).format(dateFromIso(viewDay));$('#macroBars').innerHTML=metric('Protein',t.p,r.p,'g','p')+metric('Kohlenhydrate',t.c,r.c,'g','c')+metric('Fett',t.fat,r.fat,'g','fat');$('#micros').innerHTML='<div class="nutgrid">'+[['Zucker','sugar','g'],['Ballaststoffe','fiber','g'],['Vitamin C','vc','mg'],['Eisen','iron','mg'],['Selen','selenium','µg'],['Jod','iodine','µg'],['Magnesium','magnesium','mg'],['Calcium','calcium','mg'],['Vitamin B12','b12','µg'],['Vitamin D','vitD','µg'],['Folat','folate','µg'],['Zink','zinc','mg'],['Kalium','potassium','mg']].map(function(x){return '<div class="microBox">'+metric(x[0],t[x[1]],r[x[1]],x[2],x[1])+'</div>'}).join('')+'</div><p class="small muted">Nur bekannte Werte werden addiert. Unvollständige Angaben erlauben keine Aussage über einen Mangel.</p>';
 var log=entries(viewDay);$('#eaten').innerHTML=log.length?log.map(function(e,i){var f=resolveFood(e);return '<div class="meal" data-eaten="'+i+'"><button class="mealToggle" type="button" aria-expanded="false"><span class="grow"><strong>'+escapeHTML(e.name)+'</strong><small>'+fmt(e.g)+' '+unitOf(f)+' · '+(known(f,'kcal')?fmt(f.kcal*e.g/100,0)+' kcal':'Energie unbekannt')+'</small></span><span aria-hidden="true">⌄</span></button><div class="food-detail">'+nutrientTable(f,e.g)+'<p class="small muted">'+escapeHTML(sourceText(f))+'</p><button class="mealDelete" data-remove="'+i+'">Eintrag entfernen</button></div></div>'}).join(''):'<div class="foodEmpty"><span class="emptyIcon">＋</span><strong>Was hast du gegessen?</strong><p>Suche dein Lebensmittel oder lege ein eigenes Rezept an.</p><button class="primary" id="emptyAdd">Essen hinzufügen</button></div>';
 $$('.mealToggle').forEach(function(b){b.onclick=function(){var open=b.nextElementSibling.classList.toggle('open');b.setAttribute('aria-expanded',String(open))}});$$('[data-remove]').forEach(function(b){b.onclick=function(){var i=Number(b.dataset.remove),removed=state.foodLog[viewDay].splice(i,1)[0],date=viewDay;if(!save()){state.foodLog[date].splice(i,0,removed);return}lastRemoved={entry:removed,date:date,index:i};renderAll();$('#undoMeal').hidden=false}});if($('#emptyAdd'))$('#emptyAdd').onclick=function(){$('#openFood').click()};$$('[data-nutrient]').forEach(function(b){b.onclick=function(){showSources(b.dataset.nutrient,b.querySelector('b').textContent)}})}
@@ -1144,6 +1224,175 @@ window.addEventListener("hashchange",nav);
 renderSchedule=function(){if(window.ffHabitsRender)window.ffHabitsRender(selectedDate())};
 function renderAll(){renderGlobalDateNav();renderWeekSteps();renderFood();renderSchedule();try{renderGym()}catch(err){var x=$("#exercises");if(x)x.innerHTML='<div style="padding:14px 0;color:#ff6670">Gym konnte nicht geladen werden.</div>';console.error(err)}renderProgress();renderHealth();renderFeeling();renderCoach();ffFeelingAuto();}
 if($("#createFoodTop"))$("#createFoodTop").onclick=function(){var old=$("#createFood");if(old){old.click()}else{var m=$("#customFoodModal");if(m)m.classList.add("open")}};
+/* FORGEFIT 7 — native nutrition features; keeps existing gym, plans, offline catalog and backups intact. */
+var ffFoodPanel='meals', ffFoodMode='eat', ffWeekOffset=0;
+var ffPlanDate=isoDate(new Date(now.getFullYear(),now.getMonth(),now.getDate()+1,12));
+var ffDrinkDefaults={
+ water:{name:'Wasser',kcal:0,p:0,c:0,sugar:0,fat:0,sat:0,caffeinePer100:0},
+ tea:{name:'Kräutertee (ungesüßt)',kcal:0,p:0,c:0,sugar:0,fat:0,sat:0,caffeinePer100:0},
+ blacktea:{name:'Schwarzer Tee (ungesüßt)',kcal:0,p:0,c:0,sugar:0,fat:0,sat:0,caffeinePer100:20},
+ coffee:{name:'Kaffee schwarz',kcal:2,p:0,c:0,sugar:0,fat:0,sat:0,caffeinePer100:40},
+ custom:{name:'Eigenes Getränk',kcal:0,p:0,c:0,sugar:0,fat:0,sat:0,caffeinePer100:0}
+};
+var ffSuppCatalog={
+ vitD:['Vitamin D3','µg'],omega3:['Omega-3 (EPA + DHA)','mg'],magnesium:['Magnesium (elementar)','mg'],
+ creatine:['Kreatin','g'],zinc:['Zink','mg'],vc:['Vitamin C','mg'],b12:['Vitamin B12','µg'],
+ iodine:['Jod','µg'],selenium:['Selen','µg'],custom:['Anderer Wirkstoff','mg']
+};
+function ffConvertDose(value,from,to){
+ var factors={'µg':0.001,mg:1,g:1000};
+ if(!Object.prototype.hasOwnProperty.call(factors,from)||!Object.prototype.hasOwnProperty.call(factors,to))return 0;
+ return Number(value)*factors[from]/factors[to];
+}
+function ffSupplementInBase(entry){
+ if(entry.unit==='IE')return entry.key==='vitD'?Number(entry.amount)/40:0;
+ var base={vitD:'µg',magnesium:'mg',zinc:'mg',vc:'mg',b12:'µg',iodine:'µg',selenium:'µg'}[entry.key];
+ return base?ffConvertDose(entry.amount,entry.unit,base):0;
+}
+function ffEntries(d){return Array.isArray(state.foodLog[d])?state.foodLog[d]:[]}
+function ffDrinks(d){return Array.isArray(state.drinkLog[d])?state.drinkLog[d]:[]}
+function ffSupps(d){return Array.isArray(state.supplementLog[d])?state.supplementLog[d]:[]}
+function ffPlans(d){return Array.isArray(state.plannedFoodLog[d])?state.plannedFoodLog[d]:[]}
+function ffHydration(d){var a=ffDrinks(d);return {ml:a.reduce(function(v,e){return v+(Number(e.ml)||0)},0),caffeine:a.reduce(function(v,e){return v+(Number(e.caffeine)||0)},0),sugar:a.reduce(function(v,e){return v+(Number(e.nutrients&&e.nutrients.sugar)||0)*(Number(e.ml)||0)/100},0)}}
+function ffEntryId(e){var f=resolveFood(e);return [normalizeSearch(e.name),normalizeSearch(f.brand||''),unitOf(f),['kcal','p','c','fat','sat','sugar','fiber'].map(function(k){return known(f,k)?Number(f[k]):'_'}).join('|')].join('::')}
+function ffGroupEntries(arr){var map=new Map();arr.forEach(function(e,i){var key=ffEntryId(e),a=map.get(key);if(!a){a={entry:e,name:e.name,food:resolveFood(e),grams:0,count:0,indices:[],key:key};map.set(key,a)}a.grams+=Number(e.g)||0;a.count+=Number(e.count)||1;a.indices.push(i)});return Array.from(map.values())}
+function ffIntakeWithStatus(d,k){var t=totalsFor(d),count=t.missing[k]||0;return {value:t[k]||0,missing:count,unknown:ffEntries(d).length>0&&ffEntries(d).every(function(e){return !known(resolveFood(e),k)})}}
+function ffUnsat(d){var total=0,missing=0,count=0;ffEntries(d).concat(ffDrinks(d).map(function(x){return {g:x.ml,nutrients:x.nutrients,name:x.name}})).forEach(function(e){var f=resolveFood(e);if(known(f,'fat')&&known(f,'sat')){total+=Math.max(0,Number(f.fat)-Number(f.sat))*(Number(e.g)||0)/100;count++}else missing++});return {value:total,missing:missing,unknown:!count}}
+function ffPulse(){var el=$('#food>.card:first-child');if(el){el.classList.remove('ffRewardFlash');void el.offsetWidth;el.classList.add('ffRewardFlash')}try{if(navigator.vibrate)navigator.vibrate(16)}catch(e){}}
+function ffFoodSuccess(label){ffPulse();var count=ffEntries(viewDay).length+ffDrinks(viewDay).length+ffSupps(viewDay).length;toast('✓ '+label+' · '+count+' Einträge am gewählten Tag')}
+function ffRenderStreak(){var d=dateFromIso(day),count=0,has=function(id){return ffEntries(id).length+ffDrinks(id).length+ffSupps(id).length>0};if(!has(day))d.setDate(d.getDate()-1);for(var i=0;i<365;i++){var id=isoDate(d);if(!has(id))break;count++;d.setDate(d.getDate()-1)}var el=$('#ffTrackingStreak');if(el)el.innerHTML='<span>'+(count?'✦ '+count+' TAG'+(count!==1?'E':'')+' IN FOLGE':'✦ DEIN TRACKING')+'</span><strong>'+(count?'Jede Erfassung zählt.':'Mit dem ersten Eintrag beginnt deine Serie.')+'</strong>'} 
+function ffSelectFoodPanel(name){
+ if(['meals','drinks','supplements','plan'].indexOf(name)<0)return;
+ ffFoodPanel=name;
+ $$('[data-ffpanel]').forEach(function(btn){var yes=btn.dataset.ffpanel===name;btn.classList.toggle('selected',yes);btn.setAttribute('aria-pressed',String(yes))});
+ [['meals','ffPanelMeals'],['drinks','ffPanelDrinks'],['supplements','ffPanelSupplements'],['plan','ffPanelPlan']].forEach(function(p){$('#'+p[1]).hidden=p[0]!==name});
+}
+function ffFormatMetric(n,unit,approx){return (approx?'≈ ':'')+fmt(n,n>99?0:1)+' '+unit}
+function ffRenderNutrients(){
+ var r=refs(),t=totalsFor(viewDay),h=ffHydration(viewDay),unsat=ffUnsat(viewDay);
+ var keys=[
+  ['Protein','p','g',r.p,'p'],['Kohlenhydrate','c','g',r.c,'c'],
+  ['Fett gesamt','fat','g',r.fat,'fat'],['Davon Zucker','sugar','g',r.sugar,'sugar'],
+  ['Ballaststoffe','fiber','g',r.fiber,'fiber'],['Nicht gesättigt*','unsat','g',Math.max(1,t.fat),'unsat']
+ ];
+ $('#ffNutrientGrid').innerHTML=keys.map(function(x){var val=x[1]==='unsat'?unsat.value:t[x[1]],missing=x[1]==='unsat'?unsat.missing:t.missing[x[1]],none=x[1]==='unsat'?unsat.unknown:(ffEntries(viewDay).length>0&&ffEntries(viewDay).every(function(e){return !known(resolveFood(e),x[1])})),max=x[3]||1,pct=Math.max(0,Math.min(100,val/max*100));return '<div class="ffNutCell" data-kind="'+x[4]+'" title="'+(x[1]==='unsat'?'*Abgeleitet aus Gesamtfett minus gesättigtem Fett; Transfette können enthalten sein.':'Nur erfasste Werte, keine Schätzung für fehlende Nährwerte.')+'"><span>'+x[0]+'</span><strong>'+(none?'—':(missing?'≈ ':'')+fmt(val,val>=100?0:1)+' '+x[2])+'</strong><div class="ffNutTrack"><i style="width:'+(none?0:pct)+'%"></i></div></div>'}).join('');
+ var supp=ffSupps(viewDay),d3=supp.filter(function(e){return e.key==='vitD'}).reduce(function(sum,e){return sum+ffSupplementInBase(e)},0);
+ $('#ffHydrationStrip').innerHTML='<button type="button" data-ffjump="drinks"><span>FLÜSSIGKEIT</span><strong>'+fmt(h.ml,0)+' ml</strong></button><button type="button" data-ffjump="drinks"><span>KOFFEIN</span><strong>'+fmt(h.caffeine,0)+' mg</strong></button><button type="button" data-ffjump="supplements"><span>VITAMIN D3 ♢</span><strong>'+fmt(d3,1)+' µg</strong></button>';
+ $('#ffHydrationStrip').querySelectorAll('[data-ffjump]').forEach(function(b){b.onclick=function(){ffSelectFoodPanel(this.dataset.ffjump)}});
+ var note=$('#ffNutnote');if(!note){note=document.createElement('p');note.id='ffNutnote';note.className='ffHint';$('#ffNutrientGrid').insertAdjacentElement('afterend',note)}
+ note.textContent='* Fett minus gesättigtes Fett, kein exakt gemessener Wert für ungesättigte Fettsäuren. „≈“ bedeutet: nicht alle Produktangaben sind vorhanden.';
+}
+function ffRenderMeals(){
+ var host=$('#eaten'),groups=ffGroupEntries(ffEntries(viewDay));
+ host.innerHTML=groups.length?groups.map(function(g,i){var f=g.food,energy=known(f,'kcal')?fmt(Number(f.kcal)*g.grams/100,0)+' kcal':'Energie unbekannt';return '<div class="meal" data-ffmeal="'+i+'"><button type="button" class="mealToggle" aria-expanded="false"><span class="grow"><strong>'+escapeHTML(g.name)+(g.count>1?'<span class="ffMealCount">×'+g.count+'</span>':'')+'</strong><small>'+fmt(g.grams)+' '+unitOf(f)+' · '+energy+'</small></span><span aria-hidden="true">⌄</span></button><div class="food-detail">'+nutrientTable(f,g.grams)+'<p class="small muted">'+escapeHTML(sourceText(f))+'</p><button data-ffremove="'+i+'" class="mealDelete">'+(g.indices.length>1?'Alle zusammengefassten Einträge entfernen':'Eintrag entfernen')+'</button></div></div>'}).join(''):'<div class="foodEmpty"><span class="emptyIcon">＋</span><strong>Noch kein Essen erfasst</strong><p>Suche ein Lebensmittel oder plane deine Mahlzeit vor.</p><button class="primary" id="emptyAdd">Essen hinzufügen</button></div>';
+ host.querySelectorAll('.mealToggle').forEach(function(b){b.onclick=function(){var isOpen=b.nextElementSibling.classList.toggle('open');b.setAttribute('aria-expanded',String(isOpen))}});
+ host.querySelectorAll('[data-ffremove]').forEach(function(b){b.onclick=function(){var group=groups[Number(b.dataset.ffremove)],d=viewDay,a=state.foodLog[d],saved=a.slice();group.indices.slice().sort(function(a,b){return b-a}).forEach(function(i){a.splice(i,1)});if(!save()){state.foodLog[d]=saved;return}lastRemoved={date:d,entries:group.indices.map(function(i){return {index:i,entry:saved[i]}})};renderAll();$('#undoMeal').hidden=false;toast('Eintrag entfernt · rückgängig möglich')}});
+ if($('#emptyAdd'))$('#emptyAdd').onclick=function(){ffOpenFood('eat')};
+}
+function ffRestoreMeal(){if(!lastRemoved)return;var d=lastRemoved.date,arr=state.foodLog[d]||(state.foodLog[d]=[]),old=arr.slice(),xs=lastRemoved.entries||[{index:lastRemoved.index,entry:lastRemoved.entry}];xs.slice().sort(function(a,b){return a.index-b.index}).forEach(function(x){arr.splice(x.index,0,x.entry)});if(!save()){state.foodLog[d]=old;return}lastRemoved=null;$('#undoMeal').hidden=true;renderAll();toast('Wiederhergestellt ✓')}
+function ffOpenFood(mode){ffFoodMode=mode==='plan'?'plan':'eat';$('#foodModal').classList.add('open');$('#foodSearch').value='';foodBrand='';foodSource='';$('#foodSourceFilter').value='';foodLimit=40;$('#foodLibrary').scrollTop=0;$('#confirmAmount').textContent=ffFoodMode==='plan'?'Für '+new Intl.DateTimeFormat('de-DE',{day:'2-digit',month:'2-digit'}).format(dateFromIso(ffPlanDate))+' planen':'Als gegessen hinzufügen';renderLibrary()}
+function ffAddMeal(){
+ var amount=Number($('#amount').value);if(!pendingFood||!Number.isFinite(amount)||amount<=0||amount>100000)return;
+ var snapshot=JSON.parse(JSON.stringify(pendingFood)),q=amount*(Number(snapshot.unitWeight)||1),d=ffFoodMode==='plan'?ffPlanDate:viewDay;
+ var key=ffFoodMode==='plan'?'plannedFoodLog':'foodLog',list=state[key][d]||(state[key][d]=[]),before=list.map(function(e){return Object.assign({},e)});
+ var entry={foodId:foodKey(snapshot),name:snapshot.name,g:q,nutrients:snapshot,count:1},signature=ffEntryId(entry),match=list.find(function(e){return ffEntryId(e)===signature});
+ if(match){match.g=Number(match.g)+q;match.count=(Number(match.count)||1)+1}else list.push(entry);
+ if(!save()){state[key][d]=before;return}
+ $('#amountModal').classList.remove('open');if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();
+ $('#foodSearch').value='';foodBrand='';foodSource='';$('#foodSourceFilter').value='';foodLimit=40;$('#foodLibrary').scrollTop=0;
+ renderLibrary();renderAll();ffPulse();toast(ffFoodMode==='plan'?'✓ Für '+new Intl.DateTimeFormat('de-DE',{day:'2-digit',month:'2-digit'}).format(dateFromIso(d))+' vorgemerkt · weiter suchen':'✓ Eingetragen · weiter suchen');
+}
+function ffDrinkData(type,amount){var f=ffDrinkDefaults[type]||ffDrinkDefaults.custom,n={kcal:f.kcal,p:f.p,c:f.c,sugar:f.sugar,fat:f.fat,sat:f.sat,fiber:0};return {name:f.name,type:type,ml:amount,nutrients:n,caffeine:Math.round((f.caffeinePer100||0)*amount/100),estimate:type==='coffee'||type==='blacktea'}}
+function ffSaveDrink(entry){var d=viewDay,list=state.drinkLog[d]||(state.drinkLog[d]=[]);list.push(entry);if(!save()){list.pop();return}renderAll();ffFoodSuccess('Getränk gespeichert')}
+function ffRenderDrinks(){
+ var d=viewDay,values=ffHydration(d),goal=Math.max(250,Number(state.profile.waterGoal)||2000);
+ $('#ffFluidTotal').textContent=fmt(values.ml,0)+' ml';$('#ffFluidGoalText').textContent='von '+fmt(goal,0)+' ml Tagesziel';$('#ffFluidBar').style.width=Math.min(100,values.ml/goal*100)+'%';$('#ffCaffeineTotal').textContent=fmt(values.caffeine,0)+' mg';$('#ffDrinkSugar').textContent=fmt(values.sugar)+' g';
+ $('#ffWaterGoal').value=goal;
+ $('#ffDrinkLog').innerHTML=ffDrinks(d).length?ffDrinks(d).map(function(e,i){return '<div class="ffLogItem"><div class="grow"><b>'+escapeHTML(e.name)+'</b><small>'+fmt(e.ml,0)+' ml · '+fmt(Number(e.nutrients&&e.nutrients.kcal||0)*e.ml/100,0)+' kcal · '+fmt(e.caffeine,0)+' mg Koffein'+(e.estimate?' (≈)':'')+'</small></div><div class="ffLogItemActions"><button class="ffDelete" type="button" data-ffdrinkremove="'+i+'" aria-label="Getränk entfernen">✕</button></div></div>'}).join(''):'<p class="ffHint">Noch keine Getränke an diesem Tag. Ein Tipp auf Wasser, Tee oder Kaffee genügt.</p>';
+ $$('[data-ffdrinkremove]').forEach(function(b){b.onclick=function(){var x=state.drinkLog[viewDay],old=x.slice();x.splice(Number(this.dataset.ffdrinkremove),1);if(!save()){state.drinkLog[viewDay]=old;return}renderAll();toast('Getränk entfernt')}})
+}
+function ffDrinkFillForm(){var type=$('#ffDrinkType').value,model=ffDrinkDefaults[type];$('#ffDrinkName').value=type==='custom'?'':model.name;$('#ffDrinkKcal').value=model.kcal;$('#ffDrinkSugarInput').value=model.sugar;$('#ffDrinkProtein').value=model.p;$('#ffDrinkCarbs').value=model.c;$('#ffDrinkFat').value=model.fat;$('#ffDrinkCaffeine').value=Math.round((model.caffeinePer100||0)*(Number($('#ffDrinkAmount').value)||250)/100);$('#ffDrinkName').readOnly=type!=='custom'}
+function ffDrinkManualSave(){
+ var amount=Number($('#ffDrinkAmount').value),name=$('#ffDrinkName').value.trim(),n={},fields={kcal:'#ffDrinkKcal',sugar:'#ffDrinkSugarInput',p:'#ffDrinkProtein',c:'#ffDrinkCarbs',fat:'#ffDrinkFat'},caffeine=Number($('#ffDrinkCaffeine').value);
+ if(!Number.isFinite(amount)||amount<=0||amount>10000||!name||!Number.isFinite(caffeine)||caffeine<0||caffeine>10000){toast('Bitte gültige Mengen eingeben');return}
+ for(var key in fields){var val=Number($(fields[key]).value);if(!Number.isFinite(val)||val<0||val>10000){toast('Ungültige Nährwertangabe');return}n[key]=val}
+ n.sat=0;n.fiber=0;
+ var type=$('#ffDrinkType').value,entry={name:name,type:type,ml:amount,nutrients:n,caffeine:caffeine,estimate:type==='coffee'||type==='blacktea'};
+ if(type==='custom'){delete n.sat;delete n.fiber} // do not assume unknown saturated fat or fiber is zero
+ ffSaveDrink(entry);$('#ffDrinkDetails').open=false;
+}
+function ffRenderSupps(){
+ var d=viewDay,arr=ffSupps(d),d3=0,mg=0,omega=0;
+ arr.forEach(function(e){if(e.key==='vitD')d3+=ffSupplementInBase(e);if(e.key==='magnesium')mg+=ffSupplementInBase(e);if(e.key==='omega3')omega+=ffConvertDose(e.amount,e.unit,'mg')});
+ $('#ffSuppHighlights').innerHTML='<div><span>D3</span><strong>'+fmt(d3,1)+' µg</strong></div><div><span>Magnesium</span><strong>'+fmt(mg,0)+' mg</strong></div><div><span>Omega-3</span><strong>'+fmt(omega,0)+' mg</strong></div>';
+ $('#ffSuppLog').innerHTML=arr.length?arr.map(function(e,i){return '<div class="ffLogItem"><div class="grow"><b>'+escapeHTML(e.name)+'</b><small>'+fmt(e.amount,2)+' '+escapeHTML(e.unit)+' Wirkstoff'+(e.key==='vitD'&&e.unit==='IE'?' · '+fmt(ffSupplementInBase(e),1)+' µg D3':'')+'</small></div><div class="ffLogItemActions"><button class="ffDelete" type="button" data-ffsuppremove="'+i+'" aria-label="Einnahme entfernen">✕</button></div></div>'}).join(''):'<p class="ffHint">Noch keine Einnahme erfasst. Menge vom Etikett eintragen und protokollieren.</p>';
+ $$('[data-ffsuppremove]').forEach(function(b){b.onclick=function(){var x=state.supplementLog[viewDay],old=x.slice();x.splice(Number(this.dataset.ffsuppremove),1);if(!save()){state.supplementLog[viewDay]=old;return}renderAll();toast('Einnahme entfernt')}});
+}
+function ffSelectSupp(){var key=$('#ffSuppType').value,def=ffSuppCatalog[key];$('#ffSuppUnit').value=def[1];$('#ffSuppNameWrap').hidden=key!=='custom';$('#ffSuppDose').value='';$('#ffSuppDose').placeholder='Menge laut Etikett'}
+function ffSaveSupp(){var key=$('#ffSuppType').value,amount=Number($('#ffSuppDose').value),unit=$('#ffSuppUnit').value,def=ffSuppCatalog[key],name=key==='custom'?$('#ffSuppName').value.trim():def[0];if(!name||!$('#ffSuppDose').value.trim()||!Number.isFinite(amount)||amount<=0||amount>1000000||(unit==='IE'&&key!=='vitD')){toast('Wirkstoff und gültige Dosis eingeben');return}var arr=state.supplementLog[viewDay]||(state.supplementLog[viewDay]=[]),entry={name:name,key:key,amount:amount,unit:unit};arr.push(entry);if(!save()){arr.pop();return}$('#ffSuppDose').value='';renderAll();ffFoodSuccess('Einnahme gespeichert')}
+function ffRenderPlan(){
+ var d=ffPlanDate,arr=ffPlans(d),groups=ffGroupEntries(arr),total={kcal:0,p:0,c:0,fat:0};
+ arr.forEach(function(e){var f=resolveFood(e);Object.keys(total).forEach(function(k){if(known(f,k))total[k]+=Number(f[k])*Number(e.g)/100})});
+ $('#ffPlanSummary').innerHTML='<span class="ffEyebrow">VORGEPLANT · '+new Intl.DateTimeFormat('de-DE',{weekday:'short',day:'2-digit',month:'short'}).format(dateFromIso(d)).toUpperCase()+'</span><strong>'+fmt(total.kcal,0)+' kcal</strong><small>'+fmt(total.p)+' g Protein · '+fmt(total.c)+' g KH · '+fmt(total.fat)+' g Fett · '+groups.length+' Lebensmittel</small>';
+ $('#ffPlanList').innerHTML=groups.length?groups.map(function(g,i){var kcal=known(g.food,'kcal')?fmt(Number(g.food.kcal)*g.grams/100,0)+' kcal':'kcal unbekannt';return '<div class="ffLogItem"><div class="grow"><b>'+escapeHTML(g.name)+(g.count>1?' ×'+g.count:'')+'</b><small>'+fmt(g.grams)+' '+unitOf(g.food)+' · '+kcal+'</small></div><div class="ffLogItemActions"><button type="button" class="ffConsume" data-ffconsume="'+i+'" '+(d>day?'disabled title="An diesem Tag noch nicht gegessen"':'')+'>'+(d>day?'Noch geplant':'Gegessen ✓')+'</button><button type="button" class="ffDelete" data-ffplanremove="'+i+'" aria-label="Geplantes Lebensmittel entfernen">✕</button></div></div>'}).join(''):'<p class="ffHint">Für diesen Tag ist noch nichts geplant. Lege dein Essen vorab fest, ohne deine heutigen Kalorien zu verändern.</p>';
+ $$('[data-ffconsume]').forEach(function(b){b.onclick=function(){if(d>day)return;var group=groups[Number(this.dataset.ffconsume)],a=state.plannedFoodLog[d],b=state.foodLog[d]||(state.foodLog[d]=[]),oldA=a.slice(),oldB=b.map(function(e){return Object.assign({},e)});group.indices.slice().sort(function(x,y){return y-x}).forEach(function(i){a.splice(i,1)});var item={foodId:group.entry.foodId,name:group.name,g:group.grams,count:group.count,nutrients:group.entry.nutrients},same=b.find(function(x){return ffEntryId(x)===ffEntryId(item)});if(same){same.g=Number(same.g)+item.g;same.count=(Number(same.count)||1)+item.count}else b.push(item);if(!save()){state.plannedFoodLog[d]=oldA;state.foodLog[d]=oldB;return}viewDay=d;renderAll();ffPulse();toast('✓ Als gegessen übernommen')}});
+ $$('[data-ffplanremove]').forEach(function(b){b.onclick=function(){var group=groups[Number(this.dataset.ffplanremove)],a=state.plannedFoodLog[d],old=a.slice();group.indices.slice().sort(function(x,y){return y-x}).forEach(function(i){a.splice(i,1)});if(!save()){state.plannedFoodLog[d]=old;return}renderAll();toast('Planung entfernt')}});
+}
+function ffRenderWeek(){
+ var start=dateFromIso(day),weekday=(start.getDay()+6)%7;start.setDate(start.getDate()-weekday+ffWeekOffset*7);
+ var days=[],total={kcal:0,p:0,c:0,fat:0,fiber:0},tracked=0,fluidTotal=0,fluidDays=0;
+ for(var i=0;i<7;i++){var d=new Date(start.getFullYear(),start.getMonth(),start.getDate()+i,12),id=isoDate(d),valid=id<=day,hasFood=valid&&(ffEntries(id).length>0||ffDrinks(id).some(function(e){return (Number(e.nutrients&&e.nutrients.kcal)||0)*(Number(e.ml)||0)/100>=20})),hasDrinks=valid&&ffDrinks(id).length>0,t=totalsFor(id);
+  if(hasFood){tracked++;Object.keys(total).forEach(function(k){total[k]+=t[k]||0})}
+  if(hasDrinks){fluidDays++;fluidTotal+=ffHydration(id).ml}
+  days.push({date:d,id:id,logged:hasFood,kcal:hasFood?t.kcal:0,valid:valid})
+ }
+ var end=days[6].date;
+ $('#ffWeekSubtitle').textContent=new Intl.DateTimeFormat('de-DE',{day:'numeric',month:'short'}).format(start)+' – '+new Intl.DateTimeFormat('de-DE',{day:'numeric',month:'short',year:'numeric'}).format(end)+' · '+tracked+' von 7 Tagen erfasst';
+ var kpis=[['Ø Kalorien',fmt(tracked?total.kcal/tracked:0,0)+' kcal'],['Ø Protein',fmt(tracked?total.p/tracked:0,0)+' g'],['Ø Kohlenhydrate',fmt(tracked?total.c/tracked:0,0)+' g'],['Ø Flüssigkeit',fluidDays?fmt(fluidTotal/fluidDays,0)+' ml':'—']];
+ $('#ffWeekKPIs').innerHTML=kpis.map(function(x){return '<div class="ffWeekKpi"><span>'+x[0]+'</span><b>'+x[1]+'</b></div>'}).join('');
+ var max=Math.max(Number(state.profile.calories)||2200,days.reduce(function(a,x){return Math.max(a,x.kcal)},0),1);
+ $('#ffWeekChart').innerHTML=days.map(function(x){var pct=Math.round(100*x.kcal/max);return '<div class="ffWeekCol '+(x.id===day?'today':'')+'" aria-label="'+escapeHTML(new Intl.DateTimeFormat('de-DE',{dateStyle:'medium'}).format(x.date))+' · '+(x.logged?fmt(x.kcal,0)+' kcal':'nicht erfasst')+'"><span class="ffWeekNum">'+(x.logged?fmt(x.kcal,0):'–')+'</span><span class="ffWeekBarWrap"><span class="ffWeekBar" style="height:'+(x.logged?Math.max(2,pct):0)+'%"></span></span><span class="ffWeekDay">'+new Intl.DateTimeFormat('de-DE',{weekday:'short'}).format(x.date)+'</span></div>'}).join('');
+ $('#ffWeekForward').disabled=ffWeekOffset>=0;
+}
+function ffNutritionRender(){ffRenderNutrients();ffRenderStreak();ffRenderMeals();ffRenderDrinks();ffRenderSupps();ffRenderPlan();ffRenderWeek()}
+var ffOriginalRenderFood=renderFood;
+renderFood=function(){ffOriginalRenderFood();if(ffDrinks(viewDay).some(function(e){return known(e.nutrients,'kcal')})&&(!ffEntries(viewDay).length||ffEntries(viewDay).every(function(e){return !known(resolveFood(e),'kcal')}))){var t=totalsFor(viewDay);$('#calories').textContent=(ffEntries(viewDay).length?'≈ ':'')+fmt(t.kcal,0)}ffNutritionRender()};
+// Rebind only food behavior; all existing training and other app handlers remain in place.
+$('#openFood').onclick=function(){ffSelectFoodPanel('meals');ffOpenFood('eat')};
+$('#confirmAmount').onclick=ffAddMeal;
+$('#undoMeal').onclick=ffRestoreMeal;
+$('#ffPlanAdd').onclick=function(){ffOpenFood('plan')};
+$('#ffPlanDate').min=day;$('#ffPlanDate').max=isoDate(new Date(now.getFullYear()+1,now.getMonth(),now.getDate(),12));$('#ffPlanDate').value=ffPlanDate;
+$('#ffPlanDate').onchange=function(){if(!this.value||this.value<day||this.value>this.max){this.value=ffPlanDate;return}ffPlanDate=this.value;ffRenderPlan()};
+$$('[data-ffpanel]').forEach(function(b){b.onclick=function(){ffSelectFoodPanel(this.dataset.ffpanel)}});
+$$('[data-ffquick]').forEach(function(b){b.onclick=function(){var item=this.dataset.ffquick,code=item==='tea'?'tea':item==='coffee'?'coffee':'water',ml=item==='coffee'?200:250;ffSaveDrink(ffDrinkData(code,ml))}});
+$('#ffWaterGoal').onchange=function(){var val=Number(this.value);if(!Number.isFinite(val)||val<250||val>10000){this.value=state.profile.waterGoal||2000;return}state.profile.waterGoal=val;save();ffRenderDrinks()};
+$('#ffDrinkType').onchange=ffDrinkFillForm;
+$('#ffDrinkAmount').oninput=function(){if($('#ffDrinkType').value!=='custom')ffDrinkFillForm()};
+$('#ffDrinkAdd').onclick=ffDrinkManualSave;
+$('#ffSuppType').onchange=ffSelectSupp;
+$('#ffSuppAdd').onclick=ffSaveSupp;
+$('#ffWeekBack').onclick=function(){ffWeekOffset--;ffRenderWeek()};
+$('#ffWeekForward').onclick=function(){ffWeekOffset=Math.min(0,ffWeekOffset+1);ffRenderWeek()};
+// Mobile Safari can retarget the synthesized click to the sheet when the keyboard collapses mid-tap.
+// Commit taps on touchend instead, with a movement threshold so scroll gestures remain scroll gestures.
+var ffTapStart=null;
+document.addEventListener('touchstart',function(e){if(e.touches.length!==1){ffTapStart=null;return}var t=e.touches[0];ffTapStart={x:t.clientX,y:t.clientY}},{passive:true,capture:true});
+document.addEventListener('touchend',function(e){
+ if(!ffTapStart||e.changedTouches.length!==1)return;var t=e.changedTouches[0],dist=Math.hypot(t.clientX-ffTapStart.x,t.clientY-ffTapStart.y);ffTapStart=null;
+ if(dist>12)return;var el=e.target.closest&&e.target.closest('#foodLibrary [data-lib],#confirmAmount,#closeAmount,#closeFood,#ffDrinkAdd,#ffSuppAdd,#ffPlanAdd,[data-ffpanel],[data-ffquick]');if(!el||el.disabled)return;
+ e.preventDefault();if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();el.click();
+},{passive:false,capture:true});
+// On phones, hide bottom navigation and workout player while typing, and size search results to the actual visual viewport.
+function ffKeyboardSync(){var vv=window.visualViewport,active=document.activeElement,tag=active&&active.tagName||'',isInput=/^(INPUT|TEXTAREA|SELECT)$/.test(tag)&&active.type!=='checkbox'&&active.type!=='file'&&active.type!=='hidden',small=window.innerWidth<=820;
+ document.documentElement.style.setProperty('--ffViewportHeight',Math.max(220,Math.round(vv?vv.height:window.innerHeight))+'px');document.documentElement.style.setProperty('--ffViewportTop',Math.max(0,Math.round(vv?vv.offsetTop:0))+'px');document.body.classList.toggle('ffKeyboardOpen',Boolean(isInput&&small));
+}
+document.addEventListener('focusin',ffKeyboardSync);
+document.addEventListener('focusout',function(){setTimeout(ffKeyboardSync,120)});
+if(window.visualViewport){window.visualViewport.addEventListener('resize',ffKeyboardSync);window.visualViewport.addEventListener('scroll',ffKeyboardSync)}
+window.addEventListener('resize',ffKeyboardSync);
+ffSelectFoodPanel('meals');ffDrinkFillForm();ffSelectSupp();ffKeyboardSync();
+
 try{renderAll()}catch(e){console.error("Initial render",e)}try{renderGym()}catch(e){console.error("Gym init",e)}try{renderHealth()}catch(e){console.error("Progress init",e)}nav();
 })();
 
